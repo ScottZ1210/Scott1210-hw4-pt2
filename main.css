@@ -1,0 +1,135 @@
+/* File: main.css pt2
+GUI Assignment: Multiplcation Table
+THis webpage is to get used to using javascript and creating a user input webpage to create the size of the multiplcation table
+Scott Zalomis, Umass Lowell Computer Science, scott_zalomis@cs.uml.edu
+Copyright (c) 2025 by Scott. All rights reserved. May be freely copied or
+excerpted for educational purposes with credit to the author.
+updated by SZ on October 25, 2025 at 5:00PM  */
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: rgb(42, 105, 147);
+        margin: 0;
+        display: flex;
+        align-items: flex-start;
+        justify-content: flex-start;
+        height: 100vh;
+        padding: 50px;
+        color: white;
+    }
+
+    .container {
+        background-color: #c5c4c4;
+        padding: 30px 40px;
+        border-radius: 15px;
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        width: 350px;
+        color: black;
+    }
+
+    h1 {
+        text-align: center;
+        color: #333333;
+        margin-bottom: 20px;
+        font-size: 1.5em;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    label {
+        font-weight: bold;
+        margin-bottom: 5px;
+    }
+
+    input[type="number"] {
+        padding: 9px 12px;
+        border-radius: 6px;
+        border: 1px solid #cccccc;
+        font-size: 0.95em;  
+        transition: 0.3s;
+    }
+
+    input[type="number"]:focus {
+        border-color: #3579aa;
+        box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+        outline: none;
+    }
+
+    button {
+        padding: 12px;
+        border-radius: 8px;
+        border: none;
+        background-color: black;
+        color: white;
+        font-weight: bold;
+        font-size: 1em;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background-color: green;
+    }
+
+    #table {
+        margin-left: 50px;
+        margin-top: 20px;
+        flex: 1;
+        color: lightblue;
+        text-align: right;
+        max-width: 100%;
+        max-height: 80vh;
+    }
+
+    table {
+        border-collapse: collapse;
+        background-color: #f4f4f4;
+        color: black;
+        transition: transform 0.3s ease; 
+    }
+
+    th {
+        border: 1px solid #555;
+        padding: 8px 12px;
+        text-align: center;
+        background-color: orange;
+    }
+
+    td {
+        border: 1px solid #555;
+        padding: 6px 10px;
+        text-align: center;
+        background-color: lightblue;
+    }
+    
+    #clearButton {
+        background-color: black;
+        color: white;
+    }
+    
+    #clearButton:hover {
+        background-color: #d9534f;
+    }
+
+    input.error {
+        border: 2px solid #d9534f;
+        background-color: #ffe6e6;
+    }
+
+    label.error {
+        color: #d9534f;
+        font-size: 0.85em;
+        margin-top: 4px;
+        min-height: 1em; 
+        
+    }
+
+    input.valid {
+        border: 2px solid #4CAF50;
+        background-color: #ecffec;
+    }   
+

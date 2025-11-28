@@ -1,0 +1,60 @@
+<!-- File: main.html pt2
+GUI Assignment: Multiplcation Table
+THis webpage is to get used to using javascript and creating a user input webpage to create the size of the multiplcation table
+Scott Zalomis, Umass Lowell Computer Science, scott_zalomis@cs.uml.edu
+Copyright (c) 2025 by Scott. All rights reserved. May be freely copied or
+excerpted for educational purposes with credit to the author.
+updated by SZ on October 25, 2025 at 5:00PM -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Multiplication Table Generator</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="main.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.3/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/ui/1.13.3/jquery-ui.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+</head>
+<body>
+<div id="tabs">
+    <ul>
+        <li><a href="#tab-form">Create Table</a></li>
+    </ul>
+    <!-- Creat the New Tab of Tables -->
+    <div id="tab-form">
+        <div class="container">
+            <h1>Multiplication Table Generator!!</h1>
+            <form id="tableForm" novalidate>
+                <div class="field">
+                    <label for="startRow">Start of Row:</label>
+                    <input type="number" id="startRow" name="startRow">
+                    <div id="startRowSlider" class="slider"></div>
+                </div>
+                <div class="field">
+                    <label for="endRow">End of Row:</label>
+                    <input type="number" id="endRow" name="endRow">
+                    <div id="endRowSlider" class="slider"></div>
+                </div>
+                <div class="field">
+                    <label for="startCol">Start of Column:</label>
+                    <input type="number" id="startCol" name="startCol">
+                    <div id="startColSlider" class="slider"></div>
+                </div>
+                <div class="field">
+                    <label for="endCol">End of Column:</label>
+                    <input type="number" id="endCol" name="endCol">
+                    <div id="endColSlider" class="slider"></div>
+                </div>
+                <button type="submit">Generate Table</button>
+                <button type="button" id="clearButton">Clear Table</button>
+                <li>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
